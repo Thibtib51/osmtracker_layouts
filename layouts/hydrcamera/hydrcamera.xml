@@ -7,8 +7,8 @@
 			<button type="voicerec" icon="logo_voice"/>
 		</row>
 		<row>
-			<button type="tag" label="Caméra" label="Caméra" icon="HydrCam_icons/camera.png"/>
-			<button type="tag" label="Hydrant" label="Hydrant" icon="HydrCam_icons/hydrant.png"/>
+			<button type="tag" label="Caméra" label="Caméra" icon="hydrcamera_icons/camera.png"/>
+			<button type="tag" label="Hydrant" label="Hydrant" icon="hydrcamera_icons/hydrant.png"/>
 		</row>
         </layout>
 </layouts>
